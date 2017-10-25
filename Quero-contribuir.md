@@ -1,5 +1,5 @@
 ## O que será feito
-Em breve, uma página chamada **"Sobre"** será criada no intuito de mostrar mais sobre o projeto e quem são seus contribuidores. É importante ressaltar à galera interessada no DeVryCalc que seus nomes podem estar nesta página. O objetivo de criação desta é simplesmente mostrar quem está ajudando a tornar o funcionamento do app cada vez melhor! E não se esqueçam, este projeto é feito para todo mundo. :smile: 
+Essa seção foi criada no intuito de mostrar mais sobre o projeto e quem são seus contribuidores. É importante ressaltar à galera interessada no DeVryCalc que seus nomes podem estar nesta página. O objetivo de criação desta é simplesmente mostrar quem está ajudando a tornar o funcionamento do app cada vez melhor! E não se esqueçam, este projeto é feito para todo mundo. :smile: 
 
 ## Mas Luiz, o que eu posso fazer para ter meu nome na página?
 Acredite se quiser, mas você não precisa ser um **guru do código** para alimentar este repositório 😆. É possível ajudar com o desenvolvimento ao relatar bugs, sugerir melhorias **sem inserir sequer uma linha de código**. Além disso, você também pode compartilhar com todos os seus colegas de instituições da DeVry Brasil, pois ajuda a espalhar o conceito de todo o projeto. Já se você **for programador** e quer **MUITO** ajudar com bug fixes e afins, se liga nessas dicas:
